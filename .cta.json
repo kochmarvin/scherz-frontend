@@ -1,0 +1,22 @@
+{
+  "projectName": "scherz-frontend",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "pnpm",
+  "includeExamples": false,
+  "tailwind": true,
+  "addOnOptions": {},
+  "envVarValues": {},
+  "git": true,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "compiler",
+    "paraglide",
+    "t3env",
+    "store",
+    "tanstack-query"
+  ]
+}

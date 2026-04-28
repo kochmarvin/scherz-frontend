@@ -1,0 +1,8 @@
+export enum CustomerType {
+    PRIVATE_PERSON = 'PRIVATE_PERSON',
+    COMPANY = 'COMPANY',
+    FAMILY = 'FAMILY',
+    DEVELOPER = 'DEVELOPER',
+    PUBLIC_CLIENT = 'PUBLIC_CLIENT',
+    OTHER = 'OTHER',
+}
